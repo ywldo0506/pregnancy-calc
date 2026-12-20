@@ -16,17 +16,17 @@
 <style>
 /* Layout: 한 컬럼 카드형 계산기 — 입력 → 40주 타임라인 → 구간별 날짜 → 유의사항 */
 :root{
-  --bg:#FFF9FB; --surface:#FFEFF4; --line:#F6D3DF; --fg:#3D2430; --muted:#8A6574;
-  --navy:#D6457A; --early:#F48FB1; --late:#C2185B; --gray:#F3E1E8; --ok:#2E8B57;
+  --bg:#EAF4FF; --surface:#FFFFFF; --line:#C5DFFF; --fg:#34516F; --muted:#526F90;
+  --navy:#345D8B; --early:#679CD5; --late:#376FAE; --gray:#DCE8F5; --ok:#2E8B57;
   --f-display:"Gowun Dodum","Noto Sans KR","Malgun Gothic",sans-serif;
   --f-body:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#21161B; --surface:#2D1E25; --line:#4A3039; --fg:#F8E8EE; --muted:#C9A7B5;
-  --navy:#F48FB1; --early:#F8A5C2; --late:#E5578C; --gray:#43303A; --ok:#5CC48A; color-scheme:dark}}
+  --bg:#142235; --surface:#1D3047; --line:#38516E; --fg:#EAF4FF; --muted:#B1C8E2;
+  --navy:#679CD5; --early:#A5CAFF; --late:#80B6F2; --gray:#344A64; --ok:#5CC48A; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#21161B; --surface:#2D1E25; --line:#4A3039; --fg:#F8E8EE; --muted:#C9A7B5;
-  --navy:#F48FB1; --early:#F8A5C2; --late:#E5578C; --gray:#43303A; --ok:#5CC48A; color-scheme:dark}
+  --bg:#142235; --surface:#1D3047; --line:#38516E; --fg:#EAF4FF; --muted:#B1C8E2;
+  --navy:#679CD5; --early:#A5CAFF; --late:#80B6F2; --gray:#344A64; --ok:#5CC48A; color-scheme:dark}
 body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.65}
 .wrap{max-width:640px;margin:0 auto;padding-block:28px 48px;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
